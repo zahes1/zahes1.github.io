@@ -3,10 +3,66 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zachary Orban</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/style.css" />
-    <title>Your Name</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
   </head>
   <body>
-   
+    <nav>
+      <p>Zachary Orban</p>
+      <p><a href="index.html">About Zachary Orban</a></p>
+    </nav>
+
+    <header>
+      <h1>Zachary Orban</h1>
+      <p>
+        211 North Ave, Athens, GA 30601 &#9632; (470) 272-4516 &#9632;
+        <a href="mailto:zto83396@uga.edu">zto83396@uga.edu</a>
+      </p>
+      <hr />
+    </header>
+
+    <section class="one-col">
+      <form
+        method="POST"
+        action="https://formsubmit.co/zto83396@uga.edu"
+        class="contact-form"
+      >
+        <div class="row-2">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required />
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+
+        <div class="row-message">
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="5" cols="50"></textarea>
+        </div>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>
+        &copy; <a href="index.html">Zachary Orban</a>
+        <a
+          href="https://www.linkedin.com/in/zachary-orban-a532122aa/"
+          target="_blank"
+          rel="noopener"
+          ><i class="fab fa-linkedin"></i
+        ></a>
+      </p>
+    </footer>
   </body>
 </html>
